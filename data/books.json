@@ -1,0 +1,25 @@
+{
+  "9780143126560": {
+    "isbn": "9780143126560",
+    "title": "Sapiens: A Brief History of Humankind",
+    "author": "Yuval Noah Harari",
+    "reviews": {
+      "alice": "Great overview of human history.",
+      "bob": "Thought-provoking but dense in parts."
+    }
+  },
+  "9780307277785": {
+    "isbn": "9780307277785",
+    "title": "The Road",
+    "author": "Cormac McCarthy",
+    "reviews": {}
+  },
+  "9780062316097": {
+    "isbn": "9780062316097",
+    "title": "The Alchemist",
+    "author": "Paulo Coelho",
+    "reviews": {
+      "charlie": "A simple but inspiring tale."
+    }
+  }
+}
